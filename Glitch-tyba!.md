@@ -1,5 +1,4 @@
-# Glitch-tyba
-Essa é a página da célula de Curitiba do [Glitch Mundo](https://glitchmundo.github.io/main/). Para ver anuncios gerais ou a programação completa de atividades, [cola aqui](https://glitchmundo.github.io/main/)!
+Essa é a wiki da célula de Curitiba do [Glitch Mundo](https://glitchmundo.github.io/main/). Nessa wiki todos os assuntos relacionados à edições passadas. Para ver anúncios gerais ou a programação completa de atividades, [cola aqui](https://glitchmundo.github.io/main/)!
 
 ### Um jeito diferente de pensar sobre coisas
 
